@@ -1,0 +1,14 @@
+C:\Users\jerem\Desktop\winforms\diolin\bin\Debug\net9.0-windows\diolin.exe
+C:\Users\jerem\Desktop\winforms\diolin\bin\Debug\net9.0-windows\diolin.deps.json
+C:\Users\jerem\Desktop\winforms\diolin\bin\Debug\net9.0-windows\diolin.runtimeconfig.json
+C:\Users\jerem\Desktop\winforms\diolin\bin\Debug\net9.0-windows\diolin.dll
+C:\Users\jerem\Desktop\winforms\diolin\bin\Debug\net9.0-windows\diolin.pdb
+C:\Users\jerem\Desktop\winforms\diolin\obj\Debug\net9.0-windows\diolin.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jerem\Desktop\winforms\diolin\obj\Debug\net9.0-windows\diolin.AssemblyInfoInputs.cache
+C:\Users\jerem\Desktop\winforms\diolin\obj\Debug\net9.0-windows\diolin.AssemblyInfo.cs
+C:\Users\jerem\Desktop\winforms\diolin\obj\Debug\net9.0-windows\diolin.csproj.CoreCompileInputs.cache
+C:\Users\jerem\Desktop\winforms\diolin\obj\Debug\net9.0-windows\diolin.dll
+C:\Users\jerem\Desktop\winforms\diolin\obj\Debug\net9.0-windows\refint\diolin.dll
+C:\Users\jerem\Desktop\winforms\diolin\obj\Debug\net9.0-windows\diolin.pdb
+C:\Users\jerem\Desktop\winforms\diolin\obj\Debug\net9.0-windows\diolin.genruntimeconfig.cache
+C:\Users\jerem\Desktop\winforms\diolin\obj\Debug\net9.0-windows\ref\diolin.dll
